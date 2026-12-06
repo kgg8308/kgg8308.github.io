@@ -5,7 +5,14 @@
     <link>https://kgg8308.github.io/</link>
     <description>맛집은 맛집! 쇼핑! King, 디지털·테슬라는 유인양품. 직접 가보고 직접 써본 리뷰만 모았습니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 05 Dec 2026 20:06:32 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 06:39:04 GMT</lastBuildDate>
+    <item>
+      <title>희자매 — 부산 서구 맛집</title>
+      <link>https://kgg8308.github.io/place/%ED%9D%AC%EC%9E%90%EB%A7%A4-1fef/</link>
+      <guid isPermaLink="true">https://kgg8308.github.io/place/%ED%9D%AC%EC%9E%90%EB%A7%A4-1fef/</guid>
+      <description>희자매 (부산광역시 서구 암남동 620-24). 직접 다녀와서 쓴 리뷰: 암남공원 조개구이 희자매 10만원 세트 3인 후기</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>청사포 — 부산 해운대구 핫플</title>
       <link>https://kgg8308.github.io/place/%EC%B2%AD%EC%82%AC%ED%8F%AC-c575/</link>
@@ -347,13 +354,6 @@
       <link>https://kgg8308.github.io/place/%ED%8C%8C%EC%9E%91-%EC%97%AC%EC%9D%98%EB%8F%84-cfa2/</link>
       <guid isPermaLink="true">https://kgg8308.github.io/place/%ED%8C%8C%EC%9E%91-%EC%97%AC%EC%9D%98%EB%8F%84-cfa2/</guid>
       <description>파작 여의도 (서울특별시 영등포구 63로 50 퐁피두센터 G층). 직접 다녀와서 쓴 리뷰: 퐁피두센터 한화 맛집 파작 여의도와 이곳 저곳</description>
-      <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>난포 63빌딩 — 서울 영등포구 맛집</title>
-      <link>https://kgg8308.github.io/place/%EB%82%9C%ED%8F%AC-63%EB%B9%8C%EB%94%A9-4adb/</link>
-      <guid isPermaLink="true">https://kgg8308.github.io/place/%EB%82%9C%ED%8F%AC-63%EB%B9%8C%EB%94%A9-4adb/</guid>
-      <description>난포 63빌딩 (서울특별시 영등포구 63로 50 G층). 직접 다녀와서 쓴 리뷰: 퐁피두센터 한화 맛집 파작 여의도와 이곳 저곳</description>
       <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>

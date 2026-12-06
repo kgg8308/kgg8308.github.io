@@ -1,6 +1,6 @@
 {
  "lists": {
-  "kgg8308": 2202,
+  "kgg8308": 2200,
   "sexpo15": 232
  },
  "posts": {
@@ -34218,6 +34218,22 @@
    "title": "도쿄 크리스마스 루미나리에 일루미네이션, 롯폰기힐즈, 아다부자이힐즈, 마루노우치",
    "date": "2026-12-03",
    "places": [],
+   "v": 2
+  },
+  "https://blog.naver.com/kgg8308/224505851708": {
+   "category": "부산맛집(해운대이외)",
+   "thumb": "https://blogthumb.pstatic.net/MjAyNjEyMDZfMTMg/MDAxNzk2NTIzMzkzNzk3.IWPnlxGYYCUd2YThNwY04ngwIYxy2JVF22scpN57PXcg.p0ic_4UHqnjVFlNvYtFutxDWCSYG3WMmbrGz5SkMs_sg.JPEG/IMG%A3%DF3726.JPG?type=s3",
+   "blog": "kgg8308",
+   "title": "암남공원 조개구이 희자매 10만원 세트 3인 후기",
+   "date": "2026-12-06",
+   "places": [
+    {
+     "name": "희자매",
+     "address": "부산광역시 서구 암남동 620-24",
+     "lat": 35.062567,
+     "lng": 129.021508
+    }
+   ],
    "v": 2
   },
   "https://blog.naver.com/sexpo15/223437629849": {
