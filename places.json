@@ -1,6 +1,6 @@
 {
  "lists": {
-  "kgg8308": 2205,
+  "kgg8308": 2206,
   "sexpo15": 235
  },
  "posts": {
@@ -34279,6 +34279,22 @@
    "title": "세이코 SBTH007 일본 빅카메라 실구매가 정리: 정가 33,000엔부터 면세·할인쿠폰·결제 혜택까지",
    "date": "2026-12-14",
    "places": [],
+   "v": 2
+  },
+  "https://blog.naver.com/kgg8308/224520332478": {
+   "category": "패션",
+   "thumb": "https://blogthumb.pstatic.net/MjAyNjEyMTdfMjc4/MDAxNzk3NDg4MTgzNTUy.l_upAy-UJHNlnh_CHVWmybS1lxFs2AKy_L4Brpa4AGEg.9fyqFsShv6c9HCt4aGO47j9W4lYPZ75l7bDVfnjFM1sg.JPEG/IMG%A3%DF3940.jpg?type=s3",
+   "blog": "kgg8308",
+   "title": "롯데프리미엄 아울렛 동부산 자라 시즌오프 시작",
+   "date": "2026-12-17",
+   "places": [
+    {
+     "name": "ZARA 롯데아울렛 동부산점",
+     "address": "부산광역시 기장군 기장읍 기장해안로 147",
+     "lat": 35.192161,
+     "lng": 129.212718
+    }
+   ],
    "v": 2
   },
   "https://blog.naver.com/sexpo15/223437629849": {

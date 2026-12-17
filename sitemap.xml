@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://kgg8308.github.io/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://kgg8308.github.io/region/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://kgg8308.github.io/region/%EB%B6%80%EC%82%B0-%EA%B8%B0%EC%9E%A5%EA%B5%B0/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -455,6 +455,12 @@
     <lastmod>2023-03-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kgg8308.github.io/place/ZARA-%EB%A1%AF%EB%8D%B0%EC%95%84%EC%9A%B8%EB%A0%9B-%EB%8F%99%EB%B6%80%EC%82%B0%EC%A0%90-a6a2/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://kgg8308.github.io/place/%ED%9D%AC%EC%9E%90%EB%A7%A4-1fef/</loc>
@@ -1736,12 +1742,6 @@
   </url>
   <url>
     <loc>https://kgg8308.github.io/place/%EB%AF%B8%EB%A6%BC%EC%96%91%EC%9E%A5-%EB%A1%AF%EB%8D%B0%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84%EC%95%84%EC%9A%B8%EB%A0%9B-%EB%8F%99%EB%B6%80%EC%82%B0%EC%A0%90-68e4/</loc>
-    <lastmod>2026-06-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://kgg8308.github.io/place/ZARA-%EB%A1%AF%EB%8D%B0%EC%95%84%EC%9A%B8%EB%A0%9B-%EB%8F%99%EB%B6%80%EC%82%B0%EC%A0%90-a6a2/</loc>
     <lastmod>2026-06-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
