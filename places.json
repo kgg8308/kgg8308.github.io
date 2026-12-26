@@ -1,6 +1,6 @@
 {
  "lists": {
-  "kgg8308": 2207,
+  "kgg8308": 2208,
   "sexpo15": 235
  },
  "posts": {
@@ -34304,6 +34304,28 @@
    "title": "롯데몰 동부산점 크리스마스 쇼핑 총정리 | 드림라이트 가든 마켓, 자라 시즌오프 최대 50%, 노스페이스 에디션",
    "date": "2026-12-24",
    "places": [],
+   "v": 2
+  },
+  "https://blog.naver.com/kgg8308/224531976589": {
+   "category": "맛집,카페 (서울경기)",
+   "thumb": "https://blogthumb.pstatic.net/MjAyNjEyMjdfMTQ1/MDAxNzk4Mjk3OTAxNjYw.DTh1whnQ3yCXEkNqJqSil0mvSTBAHPTDXJpzKF11CYQg.pjZy5T1W-M_dOVrfyJi2Ja5Wzzc8dbDhWLR80LiKhBEg.JPEG/photo_16.jpg?type=s3",
+   "blog": "kgg8308",
+   "title": "산청숯불가든 후기, 동굴 같은 숯불 고깃집에서 생고기부터 양념구이까지 2호점...",
+   "date": "2026-12-26",
+   "places": [
+    {
+     "name": "산청숯불가든 을지로 2호점",
+     "address": "서울특별시 중구 을지로14길 12 별관 2층",
+     "lat": 37.565647,
+     "lng": 126.991984
+    },
+    {
+     "name": "산청숯불가든 을지로",
+     "address": "서울특별시 중구 을지로 114-6 1층",
+     "lat": 37.565839,
+     "lng": 126.990619
+    }
+   ],
    "v": 2
   },
   "https://blog.naver.com/sexpo15/223437629849": {
