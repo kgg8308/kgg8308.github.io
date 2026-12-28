@@ -34328,6 +34328,28 @@
    ],
    "v": 2
   },
+  "https://blog.naver.com/kgg8308/224534106450": {
+   "category": "맛집,카페 (서울경기)",
+   "thumb": "https://phinf.pstatic.net/image.nmv/blog_2026_12_28_3249/07gb3raAqd_03.jpg?type=f480x480",
+   "blog": "kgg8308",
+   "title": "극악 웨이팅...드디어 갔다. 산청숯불가든 2호점, 1호든 2호든... 진짜 최고, 인생 고깃집",
+   "date": "2026-12-28",
+   "places": [
+    {
+     "name": "산청숯불가든 을지로",
+     "address": "서울특별시 중구 을지로 114-6 1층",
+     "lat": 37.565839,
+     "lng": 126.990619
+    },
+    {
+     "name": "산청숯불가든 을지로 2호점",
+     "address": "서울특별시 중구 을지로14길 12 별관 2층",
+     "lat": 37.565647,
+     "lng": 126.991984
+    }
+   ],
+   "v": 2
+  },
   "https://blog.naver.com/sexpo15/223437629849": {
    "category": "",
    "thumb": "https://ssl.pstatic.net/static/blog/icon/og_270x270.png",
